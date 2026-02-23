@@ -1,0 +1,14 @@
+{
+  "name": "openhue",
+  "version": "1.0.0",
+  "description": "Control Philips Hue lights and scenes via the OpenHue CLI.",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.703472",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md"
+  ],
+  "file_count": 1,
+  "source": "OpenClaw Official"
+}
